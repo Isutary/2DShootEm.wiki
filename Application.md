@@ -1,5 +1,5 @@
 ### Summary
-[`Application`](https://github.com/Isutary/DesignPatterns/wiki/Application) class provides access to `SDL_Window` and `SDL_Renderer`.
+`Application` class provides access to `SDL_Window` and `SDL_Renderer`.
 ### Interface
 * `static Application* getInstance(SDL_Window* window = nullptr, SDL_Renderer* renderer = nullptr)`
 * `static SDL_Window* getWindow()`
