@@ -1,7 +1,7 @@
 ### Summary
 Custom exception for `SDL_CreateRenderer`.
-## Interface
+### Interface
 * `SDLCreateRendererException(const char* error)`
 * `const char* what()`
-## Remarks
+### Remarks
 Inherits from `SDLException`
