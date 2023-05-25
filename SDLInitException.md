@@ -1,7 +1,7 @@
 ### Summary
 Custom exception for `SDL_Init`.
-## Interface
+### Interface
 * `SDLInitException(const char* error)`
 * `const char* what()`
-## Remarks
+### Remarks
 Inherits from `SDLException`
