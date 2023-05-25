@@ -1,7 +1,7 @@
 ### Summary
 Custom exception for `Application`.
-## Interface
+### Interface
 * `ApplicationException(const char* error)`
 * `const char* what()`
-## Remarks
+### Remarks
 Inherits from `SDLException`
