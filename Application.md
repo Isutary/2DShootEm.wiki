@@ -8,9 +8,9 @@
 * `window` returned by `getWindow`
 * `renderer` returned by `getRenderer`
 ### Return values
-* `getInstance` returns pointer to `Application` instance itself
-* `getWindow` returns pointer to window
-* `getRenderer` returns pointer to renderer
+* `getInstance` returns `Application*`
+* `getWindow` returns `SDL_Window*`
+* `getRenderer` returns `SDL_Renderer*`
 ### Exceptions
 `getInstance` throws `SDLException`
 ### Implementation
