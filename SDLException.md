@@ -1,4 +1,4 @@
-## SDLException
+### Summary
 Base class for custom exceptions.
 ### Interface
 `string SDL_Error`
