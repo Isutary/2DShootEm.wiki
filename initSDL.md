@@ -7,7 +7,7 @@ Initializes `SDL`, creates `SDL_Window` and `SDL_Renderer`, initializes `IMG`, a
 ### Return value
 `void`
 ### Exceptions
-`SDLException`
+* `SDLInitException`
 ### Implementation
 * `SDL_Init` is initialized for `SDL_INIT_VIDEO`
 * `SDL_Window` is created based on settings in `defs.h`
