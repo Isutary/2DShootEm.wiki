@@ -1,4 +1,4 @@
-## SDLInitException
+### Summary
 Custom exception for `SDL_Init`.
 ## Interface
 * `SDLInitException(const char* error)`
