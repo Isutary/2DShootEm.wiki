@@ -1,7 +1,7 @@
 ### Summary
 Custom exception for `SDL_CreateWindow`.
-## Interface
+### Interface
 * `SDLCreateWindowException(const char* error)`
 * `const char* what()`
-## Remarks
+### Remarks
 Inherits from `SDLException`
