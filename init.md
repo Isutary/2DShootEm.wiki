@@ -1,7 +1,7 @@
 ## initSDL
 Initializes `SDL`, creates `SDL_Window` and `SDL_Renderer`, initializes `IMG`, and initializes an instance of [`Application`](https://github.com/Isutary/DesignPatterns/wiki/Application) with `SDL_Window` and `SDL_Renderer`.
 ### Syntax
-`void initSDL(void)`
+`void initSDL()`
 ### Parameters
 `void`
 ### Return value
