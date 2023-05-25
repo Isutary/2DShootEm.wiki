@@ -9,10 +9,10 @@ Initializes `SDL`, creates `SDL_Window` and `SDL_Renderer`, initializes `IMG`, a
 ### Exceptions
 `SDLException`
 ### Implementation
-* `SDL_Init` is initialized for `SDL_INIT_VIDEO`
-* `SDL_Window` is created based on settings in `defs.h`
-* `SDL_Renderer` is created with `SDL_RENDERER_ACCELERATED` flag
-* `IMG_Init` is initialized for `IMG_INIT_PNG`
+> `SDL_Init` is initialized for `SDL_INIT_VIDEO`
+> `SDL_Window` is created based on settings in `defs.h`
+> `SDL_Renderer` is created with `SDL_RENDERER_ACCELERATED` flag
+> `IMG_Init` is initialized for `IMG_INIT_PNG`
 ### Remarks
 * `initSDL` needs be called before anything else
 * Subsequent calls to `initSDL` will be ignored
