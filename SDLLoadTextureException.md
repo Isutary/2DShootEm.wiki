@@ -1,7 +1,7 @@
 ### Summary
 Custom exception for `IMG_LoadTexture`.
 ## Interface
-* `IMG_LoadTexture(const char* error)`
+* `SDLLoadTextureException(const char* error)`
 * `const char* what()`
 ## Remarks
 Inherits from `SDLException`
