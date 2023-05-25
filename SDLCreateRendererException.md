@@ -1,4 +1,4 @@
-## SDLCreateRendererException
+### Summary
 Custom exception for `SDL_CreateRenderer`.
 ## Interface
 * `SDLCreateRendererException(const char* error)`
