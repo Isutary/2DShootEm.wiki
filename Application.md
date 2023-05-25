@@ -15,7 +15,7 @@
 `getInstance` throws [`ApplicationException`](https://github.com/Isutary/DesignPatterns/wiki/ApplicationException)
 ### Implementation
 * `getInstance` initializes `Application` on first call and returns pointer to it, subsequent calls only return pointer
-* `getInstance` throws [`ApplicationException`](https://github.com/Isutary/DesignPatterns/wiki/ApplicationException) if first call doesn't provide both `window` and `render`
+* `getInstance` throws [`ApplicationException`](https://github.com/Isutary/DesignPatterns/wiki/ApplicationException) if the first call doesn't provide both `window` and `render`
 ### Remarks
 * `Application` is initialized in [`initSDL`](https://github.com/Isutary/DesignPatterns/wiki/initSDL)
 * `Application` is implemented as singleton
