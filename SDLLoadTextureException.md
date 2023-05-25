@@ -4,4 +4,4 @@ Custom exception for `IMG_LoadTexture`.
 * `SDLLoadTextureException(const char* error)`
 * `const char* what()`
 ### Remarks
-Inherits from `SDLException`
+Inherits from [`SDLException`](https://github.com/Isutary/DesignPatterns/wiki/SDLException)
