@@ -17,6 +17,6 @@ Initializes `SDL`, creates `SDL_Window` and `SDL_Renderer`, initializes `IMG`, a
 * `initSDL` needs be called before anything else
 * Subsequent calls to `initSDL` will be ignored
 * `Application` is instantiated with newly created `SDL_Window` and `SDL_Renderer`
-* `SDL_Window*` can be access through `Application::getWindow(void)`
-* `SDL_Renderer*` can be access through `Application::getRenderer(void)`
+* `SDL_Window` can be access through `Application::getWindow(void)`
+* `SDL_Renderer` can be access through `Application::getRenderer(void)`
 
