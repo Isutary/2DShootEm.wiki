@@ -4,4 +4,4 @@ Custom exception for `SDL_CreateWindow`.
 * `SDLCreateWindowException(const char* error)`
 * `const char* what()`
 ### Remarks
-Inherits from `SDLException`
+Inherits from [`SDLException`](https://github.com/Isutary/DesignPatterns/wiki/SDLException)
