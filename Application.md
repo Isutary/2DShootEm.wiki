@@ -2,8 +2,8 @@
 `Application` class provides access to `SDL_Window` and `SDL_Renderer`.
 ### Interface
 * `static Application* getInstance(SDL_Window* window = nullptr, SDL_Renderer* renderer = nullptr)`
-* `static SDL_Window* getWindow(void)`
-* `static SDL_Renderer* getRenderer(void)`
+* `static SDL_Window* getWindow()`
+* `static SDL_Renderer* getRenderer()`
 ### Parameters
 * `window` returned by `getWindow`
 * `renderer` returned by `getRenderer`
