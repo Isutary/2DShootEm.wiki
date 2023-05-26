@@ -5,7 +5,7 @@ Loads an image from file to `SDL_Texture`.
 ### Parameters
 `filename` is name of the image to load
 ### Return value
-`SDL_Texture*`
+Returns texture loaded from `filename`
 ### Exception
 [`SDLLoadTextureException`](https://github.com/Isutary/DesignPatterns/wiki/SDLLoadTextureException)
 ### Implementation
