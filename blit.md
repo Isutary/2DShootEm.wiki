@@ -6,7 +6,7 @@ Prepares `SDL_Texture` at specific location.
 * `texture` to be rendered
 * `x` coordinate at which to render `texture`
 * `y` coordinate at which to render `texture`
-### Return values
+### Return value
 `void`
 ### Implementation
 Entire `texture` will be rendered
