@@ -8,9 +8,9 @@
 * `window` returned by `getWindow`
 * `renderer` returned by `getRenderer`
 ### Return values
-* `getInstance` returns `Application*`
-* `getWindow` returns `SDL_Window*`
-* `getRenderer` returns `SDL_Renderer*`
+* `getInstance` returns pointer to `Application` object itself
+* `getWindow` returns pointer to `window`
+* `getRenderer` returns pointer to `renderer`
 ### Exceptions
 `getInstance` throws [`ApplicationException`](https://github.com/Isutary/DesignPatterns/wiki/ApplicationException)
 ### Implementation
