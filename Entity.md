@@ -19,3 +19,4 @@ Handles entities texture and position.
 `move` can handle `SDL_SCANCODE_UP`, `SDL_SCANCODE_DOWN`, `SDL_SCANCODE_LEFT` and `SDL_SCANCODE_RIGHT`
 ### Remarks
 `move` can't move entity out of the view port
+Speed of entity is internally handled by `_speed`
